@@ -9,14 +9,16 @@ import Orders from "./pages/Orders";
 import AiMenu from "./pages/AiMenu";
 import Kiosk from "./pages/Kiosk";
 import Kitchen from "./pages/Kitchen";
+import LandingPage from "./pages/LandingPage";
 
 export default function App() {
   return (
     <BrowserRouter>
       <ToastSystem>
         <Routes>
+          <Route path="/" element={<LandingPage />} />
           <Route path="/kitchen" element={<Kitchen />} />
-          <Route path="/" element={<Layout><Dashboard /></Layout>} />
+          <Route path="/dashboard" element={<Layout><Dashboard /></Layout>} />
           <Route path="/menu" element={<Layout><Menu /></Layout>} />
           <Route path="/tables" element={<Layout><Tables /></Layout>} />
           <Route path="/orders" element={<Layout><Orders /></Layout>} />

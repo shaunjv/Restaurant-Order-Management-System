@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -12,33 +12,34 @@ html,
 body,
 #root {
   height: 100%;
-  background-color: #0d0c0a;
-  color: #ede8de;
+  background-color: #050505;
+  color: #f8f8f8;
+  font-family: 'Inter', sans-serif;
 }
 
-/* Custom dark scrollbar with gold thumb */
+/* Custom dark scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #171512;
+  background: #0e0e0e;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #d4a853;
+  background: #8b5cf6;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #b8922e;
+  background: #7c3aed;
 }
 
 h1,
 h2,
 h3 {
-  font-family: 'Libre Baskerville', Georgia, serif;
+  font-family: 'Inter', sans-serif;
 }
 
 /* Toast slide-in animation */

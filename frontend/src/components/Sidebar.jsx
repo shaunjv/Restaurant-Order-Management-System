@@ -2,7 +2,8 @@ import React from "react";
 import { NavLink } from "react-router-dom";
 
 const navItems = [
-  { to: "/", label: "Dashboard", icon: "🏠", end: true },
+  { to: "/", label: "Home", icon: "🌐", end: true },
+  { to: "/dashboard", label: "Dashboard", icon: "📊" },
   { to: "/menu", label: "Menu", icon: "🍽️" },
   { to: "/tables", label: "Tables", icon: "🪑" },
   { to: "/orders", label: "Orders", icon: "📋" },
@@ -18,11 +19,11 @@ export default function Sidebar() {
       <div className="py-6 px-5 border-b border-border">
         <h1
           className="text-gold text-xl font-bold leading-tight"
-          style={{ fontFamily: "'Libre Baskerville', Georgia, serif" }}
+          style={{ fontFamily: "'Inter', sans-serif", letterSpacing: "-0.5px" }}
         >
-          🍽 Bella Vista
+          Bella Vista
         </h1>
-        <p className="text-muted text-xs mt-1">Restaurant Management</p>
+        <p className="text-muted text-xs mt-1">Management Portal</p>
       </div>
 
       {/* Nav */}
